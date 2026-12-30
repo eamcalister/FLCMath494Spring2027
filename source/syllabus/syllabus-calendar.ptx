@@ -9,13 +9,13 @@
         Learning Lean 1
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Section?, Topic</cell>
+            <cell>Monday</cell> <cell>Computer Set-up, First Proofs</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Section?, Topic</cell>
+            <cell>Wednesday</cell> <cell>Fundamentals with Logical Statements</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>Section?, Topic</cell>
+            <cell>Friday</cell> <cell>Parity Proofs</cell>
         </row>
     </tabular>
     </p>
@@ -27,13 +27,13 @@
     <p>
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Section?, Topic</cell>
+            <cell>Monday</cell> <cell>Proofs with Sets</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Section?, Topic</cell>
+            <cell>Wednesday</cell> <cell>Proofs about Functions</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>Section?, Topic</cell>
+            <cell>Friday</cell> <cell>Induction</cell>
         </row>
     </tabular>
     </p>
@@ -45,13 +45,13 @@
     (Learn Lean 3)
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Section?, Topic</cell>
+            <cell>Monday</cell> <cell>More Induction</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Section?, Topic</cell>
+            <cell>Wednesday</cell> <cell>Induction, Sets, etc.</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>Section?, Topic</cell>
+            <cell>Friday</cell> <cell>Proof Lab</cell>
         </row>
     </tabular>
     </p>
@@ -63,13 +63,13 @@
         (Assisted Case Studies 1)
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Section?, Topic</cell>
+            <cell>Monday</cell> <cell>Introduction and Theorem Choices</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Section?, Topic</cell>
+            <cell>Wednesday</cell> <cell>Workshop Day</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>Section?, Topic</cell>
+            <cell>Friday</cell> <cell>Workshop Day</cell>
         </row>
     </tabular>
     </p>
@@ -81,10 +81,10 @@
         (Assisted Case Studies 2)
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Section?, Topic</cell>
+            <cell>Monday</cell> <cell>Presentation/Interrogation Day 1</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Section?, Topic</cell>
+            <cell>Wednesday</cell> <cell>Presentation/Interrogation Day 2</cell>
         </row>
         <row>
             <cell>Friday</cell> <cell>Mini Break, no class</cell>
@@ -96,16 +96,16 @@
 <paragraphs>
     <title>Week 6 (2/15 through 2/19)</title>
     <p>
-        (delegated Case Studies 1)
+        (Delegated Case Studies 1)
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Section?, Topic</cell>
+            <cell>Monday</cell> <cell>Introduction and Theorem Choices</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Section?, Topic</cell>
+            <cell>Wednesday</cell> <cell>Workshop Day 1</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>Section?, Topic</cell>
+            <cell>Friday</cell> <cell>Workshop Day 2</cell>
         </row>
     </tabular>
     </p>
@@ -117,13 +117,13 @@
         (Delegated Case Studies 2)
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Section?, Topic</cell>
+            <cell>Monday</cell> <cell>Presentation/Interrogation Day 1</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Section?, Topic</cell>
+            <cell>Wednesday</cell> <cell>Presentation/Interrogation Day 2</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>Section?, Topic</cell>
+            <cell>Friday</cell> <cell>Outline Conclusions and Next Steps</cell>
         </row>
     </tabular>
     </p>
@@ -135,17 +135,16 @@
         (Instructional Design 1)
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Section?, Topic</cell>
+            <cell>Monday</cell> <cell>Design 1, Pikes Peak Prep</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Section?, Topic</cell>
+            <cell>Wednesday</cell> <cell>Design 2, Pikes Peak Prep</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>Section?, Topic</cell>
+            <cell>Friday</cell> <cell>Drive to Colorado Springs</cell>
         </row>
     </tabular>
     </p>
-    Pikes Peak? 
 </paragraphs>
 
 <paragraphs>
@@ -154,13 +153,13 @@
         (Instructional Design 2)
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Section?, Topic</cell>
+            <cell>Monday</cell> <cell>Design 3</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Section?, Topic</cell>
+            <cell>Wednesday</cell> <cell>Test on Classmates 1</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>Section?, Topic</cell>
+            <cell>Friday</cell> <cell>Test on Classmates 2</cell>
         </row>
     </tabular>
     </p>
@@ -205,16 +204,16 @@
 <paragraphs>
     <title>Week 12 (4/5 through 4/9)</title>
     <p>
-        Paper writing and talk/poster making
+        (Hard Problem Solving [talk/poster presentation])
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Section?, Topic</cell>
+            <cell>Monday</cell> <cell>Introduce Problems and Investigation</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Section?, Topic</cell>
+            <cell>Wednesday</cell> <cell>Workshop</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>Section?, Topic</cell>
+            <cell>Friday</cell> <cell>Progress Reports</cell>
         </row>
     </tabular>
     </p>
@@ -223,15 +222,16 @@
 <paragraphs>
     <title>Week 13 (4/12 through 4/16)</title>
     <p>
+        (Hard Problem Solving [talk/poster presentation])
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Section?, Topic</cell>
+            <cell>Monday</cell> <cell>Workshop</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Section?, Topic</cell>
+            <cell>Wednesday</cell> <cell>Comparisons</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>Section?, Topic</cell>
+            <cell>Friday</cell> <cell>Final Discussions</cell>
         </row>
     </tabular>
     MAA meeting?
@@ -244,13 +244,13 @@
         Symposium
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Section?, Topic</cell>
+            <cell>Monday</cell> <cell>Final Prep</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Section?, Topic</cell>
+            <cell>Wednesday</cell> <cell>Final Prep</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>Section?, Topic</cell>
+            <cell>Friday</cell> <cell>Party?</cell>
         </row>
     </tabular>
     </p>

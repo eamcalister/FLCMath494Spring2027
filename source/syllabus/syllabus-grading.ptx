@@ -9,16 +9,16 @@
         <cell>Assignment Category</cell> <cell>Weight</cell>
       </row>
       <row>
-        <cell>Webwork (Online Homework System)</cell> <cell>25%</cell>
+        <cell>Participation and Intermediate Homework Activities</cell> <cell>50%</cell>
       </row>
       <row>
-        <cell>Weekly Activities</cell> <cell>10%</cell>
+        <cell>Instructional Intervention Activity</cell> <cell>15%</cell>
       </row>
       <row>
-        <cell>Three Midterm Exams</cell> <cell>15% each</cell>
+        <cell>Public Presentation</cell> <cell>15%</cell>
       </row>
       <row>
-        <cell>Cumulative Final Exam</cell> <cell>20%</cell>
+        <cell>Final Paper</cell> <cell>20%</cell>
       </row>
     </tabular>
     <p>
@@ -68,50 +68,27 @@
 
   
   <paragraphs xml:id="webwork">
-    <title>Webwork</title>
+    <title>Participation and Intermediate Homework Activities</title>
     <p>
-      Webwork is our online homework system. An account has been created for you and a link posted on Canvas. You should check Webwork every class day for new assignments. Their due dates are posted with the assignment. Typically, Webwork assignments will be due at 11:59pm two business days after that section's material has been completed in class. Thus, we have the following:
-    </p>
-    <tabular>
-      <row header="yes">
-        <cell>Day</cell><cell>Day Due</cell>
-      </row>
-      <row>
-        <cell>Monday</cell><cell>Wednesday</cell>
-      </row>
-      <row>
-        <cell>Wednesday</cell><cell>Friday</cell>
-      </row>
-      <row>
-      <cell>Thursday</cell><cell>Monday</cell>
-      </row>
-      <row>
-        <cell>Friday</cell><cell>Tuesday</cell>
-      </row>
-    </tabular>
-    <p>
-      After the due date there will be a reduced credit period of 48 hours for each Webwork assignment in which you can receive 75% credit on all work completed.
-    </p>
-    <p>
-      Because online homework tells you if your answer is right or wrong as soon as you submit it, and for most questions you will be allowed multiple submissions, doing online homework may take you longer than doing written homework. So, give yourself plenty of time by starting your homework ASAP after it is assigned. This will give you time to do the assignment and get help if you need it.
+      Throughout the semester, we will be working on exploring assisted proof writing and Lean formalization. To do this successfully, we need to consistently work and communicate our understanding and difficulties. Homework assignments will be posted on Canvas and you will receive a weekly participation grade.
     </p>
   </paragraphs>
   <paragraphs xml:id="weekly-activities">
-    <title>Weekly Activities</title>
+    <title>Instructional Intervention Activity</title>
     <p>
-      Each week, typically on Thursdays, class time will be spent on an activity (such as a worksheet) intended to bring together material we have learned in the last week. Group work will be encouraged, but each student must turn in their own assignment.
+      In this activity we will explore the possible role of AI assitance and Lean formalization in introductory proof writing courses. Details to come (see schedule for timing).
     </p>
   </paragraphs>
   <paragraphs xml:id="midterm-exams">
-    <title>Midterm Exams</title>
+    <title>Public Presentation</title>
     <p>
-      There will be three midterm exams given in class on 9/19, 10/17, and 11/4. The class day before exams will be reserved for review. 
+      Students are expected to present preliminary design of their instructional interventions (and background) at the Pikes Peak Regional Undergraduate Mathematics Research Conference on March 6. The final results of the project will be presented at the FLC undergraduate research symposium. Presentations may be posters or talks.
     </p>
   </paragraphs>
   <paragraphs xml:id="final">
-    <title>Cumulative Final Exam</title>
+    <title>Final Paper</title>
     <p>
-      Your cumulative final exam will be Wednesday, December 10, from 7:30-9:30am. The room will be announced prior to the final exam.
+      Students will write up their work in a polished (following publication guidelines) form, due finals week.
     </p>
   </paragraphs>
 </section>

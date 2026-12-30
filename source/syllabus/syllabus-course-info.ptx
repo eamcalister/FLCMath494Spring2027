@@ -5,49 +5,30 @@
       <dl>
         <li><title>Course Title</title>
           <p>
-            Course Title
+            Mathematics Senior Capstone
           </p>
         </li>
         <li><title>Course Number</title>
           <p>
-            MATH XXX
+            MATH 494
           </p>
         </li>
         <li><title>Credits</title>
           <p>
-            n
+            3
           </p>
         </li>
-        <li><title>Times and Rooms</title>
+        <li><title>Times and Room</title>
         <!--e.g.-->
-        <ul>
-        <li>  
-          <em>Section 1 Time and Room(s):</em> 8:00-8:55am, MWF Noble 110, Th Noble 160
-        </li>
-        <li>
-            <em>Section 2 Time and Room(s):</em> 10:10-11:05am, MWF Noble 110, Th Berndt 340
-        </li>
-        <li>
-            <em>Section 3 Time and Room(s):</em> 11:25am-12:20pm, MWF Noble 110, Th Berndt 340
-        </li>
-        <li>
-            <em>Section 4 Time and Room(s):</em> 2:30-3:25pm, MWF Noble 110, Th Berndt 340
-        </li>
-      </ul>
+        <p>
+          12:20-1:15pm in EBH 040
+        </p>
     </li>
-        <li><title>Instructors</title>
-          <ul>
-            <li>
+        <li><title>Instructor</title>
+
               <p>
-                <em>Section 1 - </em> Eddie Math (<url href="mailto:math_e@fortlewis.edu">math_e@fortlewis.edu</url>)
-              </p>
-            </li>
-            <li>
-              <p>
-                <em>Section 2 - </em> Emilia Numbers (<url href="mailto:enumbers@fortlewis.edu">enumbers@fortlewis.edu</url>)
-              </p>
-            </li>
-          </ul>        
+                Erich McAlister (<url href="mailto:mcalister_e@fortlewis.edu">mcalister_e@fortlewis.edu</url>)
+              </p>      
         </li>
       </dl>
     </p>
@@ -55,7 +36,7 @@
   <paragraphs xml:id="description">
     <title>Course Description</title>
     <p>
-      Enter the catalog description of the course here.
+      This course will be taught in seminar style. Each participant will contribute equally to the development of a mathematical topic chosen by the instructor. The mathematics will draw on and extend skills and concepts learned in previous mathematics courses. Each student will produce a final product to effectively communicate the results of their study in this course.
     </p>
   </paragraphs>
 
@@ -67,29 +48,16 @@
   <paragraphs xml:id="course-materials">
     <title>Course Materials</title>
     <p>
-      Required Text: Enter the required textbook here, include ISBN.
-    </p>
-    <p>
-      Other required software, suggested readings, course packs, et. should be included here.
+      All course materials will be available online.
     </p>
   </paragraphs>
 
   <paragraphs xml:id="office-hours">
     <title>Student Office Hours</title>
-    <p>
-    <ul>
-      <li>
         <p>
-          <em>Eddie Math's Office Hours:</em>
+          <em>Erich's Office Hours:</em> MW 1:30-2:30pm in EBH 262, F 1:30-2:30pm in the PEC
         </p>
-      </li>
-      <li>
-        <p>
-          <em>Emilia Numbers' Office Hours:</em>
-        </p>
-      </li>
-    </ul>
-  </p>
+  
   </paragraphs>
 
   <paragraphs xml:id="feedback">
@@ -103,17 +71,14 @@
     <!--Course policies are made by intructional teams; these are examples.-->
     <title>Missing Class</title>
     <p>
-      If you need to miss class, that is ok. If you miss class, be sure to check Canvas and Webwork for assignments, and try to get notes from a classmate. If you're still having difficulty with the material, use office hours or the Peer Education Center to get caught up. If you need an extension on an assignment, just ask your professor and it will likely be granted.
-    </p>
-    <p>
-      If you need to miss class for an extended period of time, let your professor know so that we may work out a remote accommodation.
+      It is expected that you will be in class, on time, for every class meeting. This maximizes your opportunity to learn and your teacher's ability to help you learn. If you must miss class, be sure to check Canvas and Webwork for assignments, and try to get notes from a classmate. If you're still having difficulty with the material, use office hours or the Peer Education Center to get caught up. If you need an extension on an assignment, just ask your professor and it will likely be granted.
     </p>
   </paragraphs>
 
   <paragraphs xml:id="tech">
     <title>Technology and Software Requirements</title>
     <p>
-      You will need to be able to access Canvas and Webwork (online homework system) to submit assignments online. Internet access and a scanning device are required. Calculators will not be used on exams, but will frequently be useful for homework and in class.
+      You will need a computer with VSCode and Lean for this class. We will be installing some software on the first day of class.  
     </p>
   </paragraphs>
 </section>

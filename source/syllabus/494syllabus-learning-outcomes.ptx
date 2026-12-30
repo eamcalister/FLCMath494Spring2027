@@ -1,0 +1,38 @@
+
+  <section xml:id="los"><title>Learning Outcomes</title>
+  <!--This version of the learning outcomes is for Math 121 and is GTPathways compliant.-->
+  <paragraphs xml:id="clos">
+    <title>Course Learning Outcomes</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Students demonstrate a conceptual understanding of the meaning of algebraic forms, and
+            recognize differences between algebraic expressions and equations.
+          </p>
+        </li>
+        <li>
+          <p>
+            Students will learn basic tactic-based proof formalization techniques in the Lean programming language.
+          </p>
+        </li>
+        <li>
+          <p>
+            Students will explore the role of humans and machines in the teaching, learning, and creation of mathematics.
+          </p>
+        </li>
+        <li>
+          <p>
+            Students will create an instructional unit for a class integrating AI assistance and Lean formalization.
+          </p>
+        </li>
+        <li>
+          <p>
+            Students will present their findings in a professional setting.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+</section>
