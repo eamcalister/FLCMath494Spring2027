@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+    <!-- When creating a new activity, make a copy of this file with appropriate name -->
+        <worksheet margin="1in" bottom="1.25cm" xml:id="Homework2">
+            <title>Homework 2: More Logic, and Parity Proofs</title>
+
+            <introduction>
+                <p>
+                    Complete the following exercise. Upload your written work and Lean code as separate files on Canvas.
+                </p>
+            </introduction>
+
+            <exercise workspace="2in">
+                <introduction>
+                    <p>
+                        In class we proved that <m>\not (P\Rightarrow Q)\Rightarrow (P\wedge \not Q)</m>. Now we want to prove the converse, so that logical equivalence is established. Thus, we are considering the proposition
+                        <md>
+                            (P\wedge \neg Q)\Rightarrow \neg (P\Rightarrow Q)
+                        </md>
+                        
+                    </p>
+                </introduction>
+                <task>
+                    <statement>
+                        <p>
+                            Write a plain language proof of this logical statememt.
+                        </p>
+                    </statement>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            Construct a formal proof in Lean. Be sure it compiles and include comments in your code.
+                        </p>
+                    </statement>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            How hard is this? Are you hoping it gets easier?
+                        </p>
+                    </statement>
+                </task>
+            </exercise>
+            <exercise>
+                <introduction>
+                    <p>
+                        Prove each of the following (how to in Lean is Friday).
+                    </p>
+                </introduction>
+                <task>
+                    <statement>
+                        <p>
+                            The sum of two even numbers is even.
+                        </p>
+                    </statement>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            The sum of two odd numbers is even.
+                        </p>
+                    </statement>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            The product of two even numbers is even.
+                        </p>
+                    </statement>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            The product of two odd numbers is odd.
+                        </p>
+                    </statement>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            A number is even if and only if its square is even.
+                        </p>
+                    </statement>
+                </task>
+            </exercise>
+        </worksheet>

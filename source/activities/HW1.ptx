@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+    <!-- When creating a new activity, make a copy of this file with appropriate name -->
+        <worksheet margin="1in" bottom="1.25cm" xml:id="Homework1">
+            <title>Homework 1: Your First Lean</title>
+
+            <introduction>
+                <p>
+                    Here is your first intro to Lean. The first part of this assignment is to do the reading of <url href="https://scholarship.claremont.edu/jhm/vol13/iss1/7/"/>. The ideas within this article is inspiration for this course.
+                </p>
+                <p>
+                    Also, you will complete the following exercise. For the next several assignments, you will have problems like this. Upload your written work and Lean code as separate files on Canvas.
+                </p>
+            </introduction>
+
+            <exercise workspace="2in">
+                <introduction>
+                    <p>
+                        Let <m>P</m>, <m>Q</m>, and <m>R</m> be propositions. Consider the proposition:
+                        <md>
+                            ((P\Rightarrow Q)\wedge (Q\Rightarrow R))\Rightarrow (P\Rightarrow R).
+                        </md>
+                    </p>
+                </introduction>
+                <task>
+                    <statement>
+                        <p>
+                            Write a plain language proof of this logical statememt.
+                        </p>
+                    </statement>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            Construct a formal proof in Lean. Be sure it compiles and include comments in your code.
+                        </p>
+                    </statement>
+                </task>
+            </exercise>
+        </worksheet>

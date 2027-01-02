@@ -2,15 +2,17 @@
 <pretext xmlns:xi="http://www.w3.org/2001/XInclude">
   <xi:include href="./docinfo.ptx" />
   <article xml:id="sec-section-name" >
-    <title>In-Class Activities</title>
+    <title>Homework</title>
     <xi:include href="./frontmatter.ptx" />
 
     <introduction>
       <p>
-        These activities are designed to be used in class to help students understand the material. They are not graded, but students are encouraged to work on them in groups and ask the instructor for help when needed.
+        Homework
       </p>
     </introduction>
-    <xi:include href="./activities/AssistedCaseStudyTheorems.ptx"/>
+
+    <xi:include href="./activities/HW1.ptx"/>
+    <xi:include href="./activities/HW2.ptx"/>
     
 
     <!-- Add more xi:include files here to include them in the main course -->
